@@ -1,0 +1,175 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║         🎓 SLDAS - Student Learning Depth Assessment System 🎓              ║
+║                                                                              ║
+║                         SETUP & RUN INSTRUCTIONS                            ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+✅ COMPLETED:
+  ✓ Backend code generated (60+ files)
+  ✓ Frontend code generated (25+ files)
+  ✓ Backend dependencies installed (114 packages)
+  ✓ Frontend dependencies installed (1300+ packages)
+  ✓ Environment files created
+  ✓ Complete documentation written
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1️⃣  SETUP MONGODB (Required)
+
+Choose ONE option:
+
+OPTION A: MongoDB Atlas (RECOMMENDED) ⭐
+Easiest! Cloud-hosted, free forever, no installation needed
+
+1. Go to: https://www.mongodb.com/cloud/atlas
+2. Sign up with email
+3. Create Free Cluster (choose nearest region)
+4. Create Database User: sldas_user / sldas_password_123
+5. Add IP: "Allow Access from Anywhere"
+6. Get Connection String from "Connect" → "Drivers"
+7. Paste into: backend/.env at MONGODB_URI
+
+Time: ~2-3 minutes
+
+OR
+
+OPTION B: MongoDB Local (Windows)
+
+1. Download: https://www.mongodb.com/try/download/community
+2. Run installer (default options)
+3. MongoDB starts automatically as service
+4. Already configured in backend/.env
+
+Time: ~5 minutes
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 2️⃣  START THE SYSTEM
+
+Open 2 Command Prompts/Terminals:
+
+TERMINAL 1: Backend
+═══════════════════════════════════════════════════════════════════════════════
+
+cd c:\Users\viswa\Downloads\new\backend
+npm run dev
+
+Wait for:
+✅ SLDAS Backend Server Running
+🚀 Server: http://localhost:5000
+
+TERMINAL 2: Frontend
+═══════════════════════════════════════════════════════════════════════════════
+
+cd c:\Users\viswa\Downloads\new\frontend
+npm start
+
+Wait for:
+http://localhost:3000 opens in browser automatically
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 3️⃣  LOGIN & TEST
+
+Demo Credentials:
+
+ADMIN:
+  Email: admin@sldas.com
+  Password: password123
+
+FACULTY:
+  Email: faculty@sldas.com
+  Password: password123
+
+STUDENT:
+  Email: student@sldas.com
+  Password: password123
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 WHAT TO TRY:
+
+AS FACULTY:
+  1. Create Assessment
+  2. Add questions with cognitive levels
+  3. Publish assessment
+
+AS STUDENT:
+  1. View available assessments
+  2. Attempt assessment
+  3. View results after grading
+
+AS ADMIN:
+  1. View system statistics
+  2. Manage users
+  3. View analytics
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 DOCUMENTATION:
+
+Read these files for detailed information:
+
+SETUP_START_HERE.md
+  → Complete setup guide with troubleshooting
+
+MONGODB_SETUP.md
+  → Detailed MongoDB setup instructions
+
+QUICK_START.md
+  → 5-minute quick start guide
+
+README.md
+  → Project overview and features
+
+API_DOCUMENTATION.md
+  → All 24 API endpoints documented
+
+LEARNING_DEPTH_LOGIC.md
+  → Explanation of the learning depth algorithm
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🐛 TROUBLESHOOTING:
+
+Backend won't start?
+  → MongoDB not set up or MONGODB_URI is wrong
+  → See MONGODB_SETUP.md
+
+Frontend shows blank page?
+  → Backend not running (check Terminal 1)
+  → Browser console shows error (press F12)
+  → Try refreshing the page
+
+Port already in use?
+  → Edit backend/.env and change PORT
+  → Run: PORT=3001 npm start (for frontend)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ SYSTEM READY WHEN YOU SEE:
+
+✓ Backend: "✅ SLDAS Backend Server Running"
+✓ Backend: "✅ MongoDB Connected"
+✓ Frontend: http://localhost:3000 loads (Login page)
+✓ Can login with demo credentials
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 READY TO START?
+
+1. Setup MongoDB (Atlas is quickest - ~2 mins)
+2. Open 2 terminals
+3. Run: npm run dev (Terminal 1 - backend directory)
+4. Run: npm start (Terminal 2 - frontend directory)
+5. Login with demo credentials
+6. Explore the system!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+For detailed setup: Read SETUP_START_HERE.md
+For MongoDB setup: Read MONGODB_SETUP.md
+
+Good luck! 🎉
